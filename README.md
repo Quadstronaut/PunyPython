@@ -119,7 +119,7 @@ PunyPython/
 │   └── add_2_numbers/             — 6 approaches
 │
 └── venv_manager.py                — CLI tool for managing Python virtual environments
-                                     (macOS/Linux only; on Windows `list` and `create` do not work as written)
+                                     (made for macOS/Linux; on Windows `list` finds nothing and `create` needs `python3`)
 ```
 
 ### Folder Map at a Glance
@@ -165,7 +165,7 @@ all examples are written as expressions and print statements you can follow top 
 ```bash
 python LearnXinY/Primitives/numbers.py
 python LearnXinY/Collections/lists.py
-python LearnXinY/Classes/inheritance.py
+python LearnXinY/Classes/magic_methods.py
 ```
 
 For the algorithm files, compare the approaches side by side to see the trade-offs
