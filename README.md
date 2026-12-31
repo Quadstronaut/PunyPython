@@ -23,14 +23,21 @@
 
 </div>
 
+> [!NOTE]
+> **Maintenance:** not actively developed. The last code change was in June 2026.
+
 ---
 
 <a id="about"></a>
 
 ## 📖 About
 
-PunyPython is a **Python-only** educational reference repository. Every file is a
-runnable, heavily-commented script you can read, copy, paste, and experiment with.
+PunyPython is a **Python-only** educational reference repository. Each file is a
+script you can read, copy, paste, and experiment with.
+
+> [!WARNING]
+> Known issue: `LearnXinY/Classes/inheritance.py` stops with `AttributeError` at `bat.fly`,
+> so the examples below that line do not run.
 
 | What | Details |
 |---|---|
@@ -103,7 +110,7 @@ PunyPython/
 ├── Textual/
 │   ├── hello_world.py
 │   ├── ascii_value_of_char.py     — print ASCII value of every character in user input
-│   └── remove_nth_char.py         — remove the character at index n (0-based) from a string
+│   └── remove_nth_char.py         — removes every `l` from `"hello world"` (the name does not match)
 │
 ├── Mathmatical/
 │   ├── Armstrong_number_check.py
@@ -112,7 +119,7 @@ PunyPython/
 │   └── add_2_numbers/             — 6 approaches
 │
 └── venv_manager.py                — CLI tool for managing Python virtual environments
-                                     (Unix-first; Windows-compatible with caveats — see script header)
+                                     (macOS/Linux only; on Windows `list` and `create` do not work as written)
 ```
 
 ### Folder Map at a Glance
@@ -121,20 +128,20 @@ PunyPython/
 graph TD
     ROOT["🐍 PunyPython"]
 
-    ROOT --> LXY["📚 LearnXinY/\nCore language reference"]
-    ROOT --> ARR["🔢 Arrays/\n5–6 approaches each"]
-    ROOT --> LST["📋 Lists/\n4 approaches"]
-    ROOT --> TXT["🔤 Textual/\n3 scripts"]
-    ROOT --> MTH["➕ Mathmatical/\n4–6 approaches each"]
-    ROOT --> VNV["⚙️ venv_manager.py\nCLI venv tool"]
+    ROOT --> LXY["📚 LearnXinY/<br/>Core language reference"]
+    ROOT --> ARR["🔢 Arrays/<br/>5–6 approaches each"]
+    ROOT --> LST["📋 Lists/<br/>4 approaches"]
+    ROOT --> TXT["🔤 Textual/<br/>3 scripts"]
+    ROOT --> MTH["➕ Mathmatical/<br/>4–6 approaches each"]
+    ROOT --> VNV["⚙️ venv_manager.py<br/>CLI venv tool"]
 
-    LXY --> PRI["Primitives\nnumbers · strings · booleans"]
-    LXY --> VAR["Variables\nassignment"]
-    LXY --> COL["Collections\nlists · tuples · dicts · sets"]
-    LXY --> CFW["ControlFlow\nconditionals · loops · exceptions · comprehensions"]
-    LXY --> FUN["Functions\nbasics · args · closures · decorators · generators"]
-    LXY --> MOD["Modules\nimports"]
-    LXY --> CLS["Classes\nbasics · properties · inheritance · magic_methods"]
+    LXY --> PRI["Primitives<br/>numbers · strings · booleans"]
+    LXY --> VAR["Variables<br/>assignment"]
+    LXY --> COL["Collections<br/>lists · tuples · dicts · sets"]
+    LXY --> CFW["ControlFlow<br/>conditionals · loops · exceptions · comprehensions"]
+    LXY --> FUN["Functions<br/>basics · args · closures · decorators · generators"]
+    LXY --> MOD["Modules<br/>imports"]
+    LXY --> CLS["Classes<br/>basics · properties · inheritance · magic_methods"]
 
     ARR --> AR1["rotate/ — 5 approaches"]
     ARR --> AR2["sum_of_array/ — 5 approaches"]
@@ -204,8 +211,11 @@ The comment depth scales with topic complexity — purposely pedagogical, not pe
 - Original supplemental examples (marked *co-authored with Claude* in each file)
   © quadstronaut & Claude (Anthropic), also released under CC BY-SA 3.0.
 
-- Algorithm files in `Arrays/`, `Lists/`, `Textual/`, and `Mathmatical/` are original
-  implementations by the repository contributors, released under CC BY-SA 3.0.
+- Algorithm files in `Arrays/`, `Lists/`, `Textual/`, and `Mathmatical/` are
+  released under CC BY-SA 3.0.
+
+The root [`LICENSE`](LICENSE) file contains the Unlicense (public domain) text, which
+differs from the statements above. `LearnXinY/` stays CC BY-SA 3.0, as its file headers say.
 
 </details>
 
